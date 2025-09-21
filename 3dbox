@@ -17,7 +17,7 @@ local Tracer_Color = Color3.fromRGB(255, 0, 0)
 local Tracer_Thickness = 2
 local Tracer_Transparency = 1 -- 1 Visible, 0 Not Visible
 
-local Shifter_Color = Color3.fromRGB(0, 255, 0)
+local Shifter_Color = Color3.fromRGB(3, 143, 254)
 
 local Autothickness = true -- Makes screen less encumbered
 
