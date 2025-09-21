@@ -21,7 +21,7 @@ local Shifter_Color = Color3.fromRGB(3, 143, 254)
 
 local Autothickness = true -- Makes screen less encumbered
 
-local Team_Check = true
+local Team_Check = false
 local red = Color3.fromRGB(240, 20, 20)
 local green = Color3.fromRGB(90, 215, 25)
 
